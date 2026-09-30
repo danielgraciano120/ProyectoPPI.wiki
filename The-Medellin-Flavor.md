@@ -1,4 +1,4 @@
-![Sistema de reservas de tours - The Medellin Flavor](https://github.com/danielgraciano120/ProyectoPPI/blob/main/docs/images/banner.png?raw=true)
+![Sistema de reservas de tours - The Medellin Flavor](https://github.com/danielgraciano120/ProyectoPPI/blob/main/banner.png?raw=true)
 
 # Sistema de reservas de tours The Medellin Flavor
 
