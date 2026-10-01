@@ -10,7 +10,7 @@ privados por Medellín, Guatapé, fincas de café y fincas de cacao, con guías
 bilingües (español/inglés) y vehículos propios (camionetas y buses según la
 cantidad de personas).
 
-![Destinos: Medellín, Guatapé, fincas de café y fincas de cacao](https://github.com/danielgraciano120/ProyectoPPI/blob/main/docs/images/destinos.png?raw=true)
+![Destinos: Medellín, Guatapé, fincas de café y fincas de cacao](https://github.com/danielgraciano120/ProyectoPPI/blob/main/destinos.png?raw=true)
 
 ## Descripción del problema
 
@@ -30,11 +30,11 @@ genera varios problemas:
 Esto hace necesario desarrollar un sistema web que centralice la gestión de
 tours, guías, vehículos, reservas y reseñas de la agencia.
 
-![Gestión manual actual frente a gestión centralizada con el sistema](https://github.com/danielgraciano120/ProyectoPPI/blob/main/docs/images/problema.png?raw=true)
+![Gestión manual actual frente a gestión centralizada con el sistema](https://github.com/danielgraciano120/ProyectoPPI/blob/main/problema.png?raw=true)
 
 ## Objetivos
 
-![Objetivo general y objetivos específicos](https://github.com/danielgraciano120/ProyectoPPI/blob/main/docs/images/objetivos.png?raw=true)
+![Objetivo general y objetivos específicos](https://github.com/danielgraciano120/ProyectoPPI/blob/main/objetivos.png?raw=true)
 
 ### Objetivo general
 
@@ -58,11 +58,11 @@ programadas, los guías, los vehículos y las reservas de los clientes.
 
 ### Arquitectura del sistema
 
-![Arquitectura: usuarios, frontend, backend .NET Core y base de datos MySQL](https://github.com/danielgraciano120/ProyectoPPI/blob/main/docs/images/arquitectura.png?raw=true)
+![Arquitectura: usuarios, frontend, backend .NET Core y base de datos MySQL](https://github.com/danielgraciano120/ProyectoPPI/blob/main/arquitectura.png?raw=true)
 
 ## Alcance
 
-![Módulos incluidos en el alcance del sistema](https://github.com/danielgraciano120/ProyectoPPI/blob/main/docs/images/alcance.png?raw=true)
+![Módulos incluidos en el alcance del sistema](https://github.com/danielgraciano120/ProyectoPPI/blob/main/alcance.png?raw=true)
 
 - Gestión de usuarios con roles: Cliente, Guía y Administrador.
 - Catálogo de tours, categorías y destinos (un tour puede incluir varias
@@ -76,7 +76,7 @@ programadas, los guías, los vehículos y las reservas de los clientes.
 
 ### Estados de una reserva
 
-![Ciclo de vida de una reserva: pendiente, confirmada, completada o cancelada](https://github.com/danielgraciano120/ProyectoPPI/blob/main/docs/images/estados-reserva.png?raw=true)
+![Ciclo de vida de una reserva: pendiente, confirmada, completada o cancelada](https://github.com/danielgraciano120/ProyectoPPI/blob/main/estados-reserva.png?raw=true)
 
 > **Fuera de alcance:** no se incluye un módulo de pagos en línea. Los
 > precios de los tours se manejan en dólares (USD) y pesos colombianos (COP).
